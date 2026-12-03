@@ -1,0 +1,7 @@
+{
+  "name": "AASMO Enterprise Company SaaS Platform",
+  "description": "Comprehensive multi-tenant company SaaS web platform for Super Admin, Companies, and Transporters with Indian localization (₹ INR, GSTIN, LR billing).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+ 
